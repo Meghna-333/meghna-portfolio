@@ -1,0 +1,97 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'cyber-purple': {
+          50: '#f5f0ff',
+          100: '#ede5ff',
+          200: '#dcceff',
+          300: '#c4a8ff',
+          400: '#a875ff',
+          500: '#8b3dff',
+          600: '#7c1aff',
+          700: '#6d0aeb',
+          800: '#5b0bc5',
+          900: '#4c0da1',
+          950: '#2e006e',
+        },
+        'electric-blue': {
+          50: '#edfaff',
+          100: '#d6f3ff',
+          200: '#b5ecff',
+          300: '#83e2ff',
+          400: '#48cfff',
+          500: '#1eb3ff',
+          600: '#0695ff',
+          700: '#007dff',
+          800: '#0864c8',
+          900: '#0d559d',
+          950: '#0e335f',
+        },
+        'neon-pink': {
+          50: '#fff0f7',
+          100: '#ffe3f0',
+          200: '#ffc6e3',
+          300: '#ff98cb',
+          400: '#ff59a8',
+          500: '#ff2d8a',
+          600: '#ff0066',
+          700: '#d7004f',
+          800: '#b10343',
+          900: '#92073b',
+          950: '#57001e',
+        },
+        'mustard': {
+          50: '#fefce8',
+          100: '#fef9c3',
+          200: '#fef08a',
+          300: '#fde047',
+          400: '#facc15',
+          500: '#eab308',
+          600: '#ca8a04',
+          700: '#a16207',
+          800: '#854d0e',
+          900: '#713f12',
+          950: '#422006',
+        },
+      },
+      fontFamily: {
+        'display': ['Outfit', 'sans-serif'],
+        'body': ['Inter', 'sans-serif'],
+        'mono': ['JetBrains Mono', 'monospace'],
+      },
+      animation: {
+        'float': 'float 6s ease-in-out infinite',
+        'float-delayed': 'float 6s ease-in-out 2s infinite',
+        'float-slow': 'float 8s ease-in-out 1s infinite',
+        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+        'gradient-shift': 'gradient-shift 8s ease infinite',
+        'spin-slow': 'spin 20s linear infinite',
+      },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+        'pulse-glow': {
+          '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
+          '50%': { opacity: '1', transform: 'scale(1.05)' },
+        },
+        'gradient-shift': {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+      },
+    },
+  },
+  plugins: [],
+}
